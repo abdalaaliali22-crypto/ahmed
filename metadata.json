@@ -1,0 +1,7 @@
+{
+  "name": "Glow & Analyze",
+  "description": "An AI-powered skincare companion that analyzes skin health from photos, checks product ingredients, and builds personalized beauty regimens.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
